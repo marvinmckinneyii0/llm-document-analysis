@@ -49,7 +49,7 @@ Finally, people need to know the order of operations: **Ingest** first, then **Q
    ```powershell
    python src/ingest.py
 
-###Ask Questions: Once the index is created, run the query script to chat with your data:
+2. **Ask Questions: Once the index is created, run the query script to chat with your data:
 
 python src/query.py
 ```powershell
