@@ -21,3 +21,36 @@ An AI-powered RAG (Retrieval-Augmented Generation) system that allows you to "ch
 ```bash
 git clone [https://github.com/marvinmckinneyii0/llm-document-analysis.git](https://github.com/marvinmckinneyii0/llm-document-analysis.git)
 cd llm-document-analysis
+
+### 2. Configure API Keys
+Create a file named `.env` in the root directory and add your OpenAI credentials:
+```env
+OPENAI_API_KEY=your_api_key_here
+
+---
+
+### 📦 Step 3: Dependency Installation
+People need to know how to install the "Tech Stack" you listed. Since you have a `requirements.txt` file, they just need the command to run it.
+
+**Add this to your README:**
+```markdown
+### 3. Install Dependencies
+It is recommended to use a virtual environment. Run the following to install all required libraries:
+
+---
+
+### 🏃 Step 4: Execution Instructions
+Finally, people need to know the order of operations: **Ingest** first, then **Query**.
+
+**Add this to your README:**
+```markdown
+### 4. Usage
+1. **Ingest Documents:** Place your PDFs in the `data/documents/` folder, then run:
+   ```powershell
+   python src/ingest.py
+
+###Ask Questions: Once the index is created, run the query script to chat with your data:
+
+python src/query.py
+```powershell
+pip install -r requirements.txt
