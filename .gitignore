@@ -1,0 +1,12 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Local environment and keys
+.env
+doc_analyzer_env/
+
+# Data and Index (Usually not uploaded to GitHub)
+data/documents/sample.pdf
+faiss_index/
+
+# Python cache
+__pycache__/
+*.pyc
