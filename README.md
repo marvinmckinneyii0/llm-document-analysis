@@ -1,4 +1,4 @@
-# LLM Document Analysis System 🚀
+# LLM Document Analysis System 
 
 An AI-powered RAG (Retrieval-Augmented Generation) system that allows you to "chat" with your PDF documents. This tool uses LangChain, OpenAI, and FAISS to extract information and provide context-aware answers to your questions.
 
@@ -15,7 +15,7 @@ An AI-powered RAG (Retrieval-Augmented Generation) system that allows you to "ch
 * `src/utils.py`: Helper functions for environment and API configuration.
 * `faiss_index/`: Local storage for your processed document embeddings.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 ```bash
@@ -39,7 +39,7 @@ It is recommended to use a virtual environment. Run the following to install all
 
 ---
 
-### 🏃 Step 4: Execution Instructions
+### Step 4: Execution Instructions
 Finally, people need to know the order of operations: **Ingest** first, then **Query**.
 
 **Add this to your README:**
